@@ -4,7 +4,8 @@
   "description": "AURA 101 TECH WORLD E-Commerce & Inventory Management Web Application",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "dev": "node server.js"
   },
   "keywords": [
     "ecommerce",

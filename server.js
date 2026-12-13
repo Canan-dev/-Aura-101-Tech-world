@@ -621,4 +621,8 @@ function startServer(preferredPort) {
   });
 }
 
-startServer(PORT);
+if (process.env.VERCEL) {
+  module.exports = (req, res) => server.emit('request', req, res);
+} else {
+  startServer(PORT);
+}
